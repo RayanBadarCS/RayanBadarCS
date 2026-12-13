@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://svg-banners.vercel.app/api?type=glitch&text1=Rayan%20Badar&width=900&height=180&textColor1=58a6ff&textColor2=ffa657" />
 
-<h3>DevOps & Cloud &nbsp;·&nbsp; iii &nbsp;·&nbsp; Full Stack &nbsp;·&nbsp; AI Systems &nbsp;·&nbsp; Cybersecurity &nbsp;·&nbsp; SEO</h3>   
+<h3>DevOps & Cloud &nbsp;·&nbsp; iii &nbsp;·&nbsp; Full Stack &nbsp;·&nbsp; AI Systems &nbsp;·&nbsp; Cybersecurity &nbsp;·&nbsp; SEO</h3>
 
 <br/>
 
@@ -12,7 +12,6 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=nayar-900&label=Profile+Views&color=1a3a6b&style=flat-square)
 &nbsp;
-
 ![GitHub](https://img.shields.io/badge/nayar--900-0d1117?style=flat-square&logo=github&logoColor=58a6ff)
 &nbsp;
 ![Location](https://img.shields.io/badge/Bahawalpur%2C_Pakistan-0d1117?style=flat-square&logo=googlemaps&logoColor=58a6ff)
@@ -29,13 +28,15 @@
 &nbsp;
 <a href="https://www.upwork.com/freelancers/~012f7aa1fc04a1b33c"><img src="https://img.shields.io/badge/Upwork-0a1628?style=for-the-badge&logo=upwork&logoColor=22c55e" /></a>
 
-</div> 
+</div>
+
+<br/>
 
 ---
 
 <div align="center">
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="25%">
 <img src="https://img.shields.io/badge/2nd%20Place-1a3a6b?style=for-the-badge" /><br/><br/>
@@ -105,19 +106,23 @@ me.say_hi()
 
 ## Projects
 
-### AEGIS AI — An Automated Earthquake Geospatial Intelligence System 
+### AEGIS AI — An Automated Earthquake Geospatial Intelligence System
 
 > AI-based predictive model integrated with live USGS earthquake feeds for real-time disaster response.
 
 `Python` · `Streamlit` · `Scikit-learn` · `USGS API` · `Pandas` · `Geospatial Analysis` · `Data Processing`
 
+<br/>
+
 ---
 
-### TraceIt — Lost & Found Mobile Application     
+### TraceIt — Lost & Found Mobile Application
 
-> Android-native app with real-time Firebase sync for university-scale lost-and-found management. 
+> Android-native app with real-time Firebase sync for university-scale lost-and-found management.
 
 `Kotlin` · `Firebase` · `Firestore` · `FCM` · `MySQL` · `Android Studio` · `Mobile-First Design`
+
+<br/>
 
 ---
 
@@ -127,6 +132,8 @@ me.say_hi()
 
 `Cisco Packet Tracer` · `IoT Architecture` · `Network QoS` · `VLANs` · `Computer Networks`
 
+<br/>
+
 ---
 
 ### Spam Ham Email Detection System
@@ -134,6 +141,8 @@ me.say_hi()
 > Naive Bayes classifier with a full NLP preprocessing pipeline and real-time prediction interface.
 
 `Python` · `Scikit-learn` · `Pandas` · `Matplotlib` · `NLP` · `Excel`
+
+<br/>
 
 ---
 
@@ -143,9 +152,11 @@ me.say_hi()
 
 `Verilog` · `Digital Logic Design` · `Computer Architecture` · `HDL Simulation`
 
+<br/>
+
 ---
 
-### Shop-X — eCommerce Storefront 
+### Shop-X — eCommerce Storefront
 
 > Responsive eCommerce frontend with dynamic product listings and clean component architecture.
 
@@ -156,6 +167,9 @@ me.say_hi()
 ## Tech Stack
 
 ### Languages
+
+<p align="center">
+
 ![Python](https://img.shields.io/badge/Python-0d1f3c?style=flat-square&logo=python&logoColor=58A6FF)
 ![C++](https://img.shields.io/badge/C++-0d1f3c?style=flat-square&logo=c%2B%2B&logoColor=58A6FF)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d1f3c?style=flat-square&logo=javascript&logoColor=58A6FF)
@@ -167,7 +181,12 @@ me.say_hi()
 ![Verilog](https://img.shields.io/badge/Verilog-0d1f3c?style=flat-square&logoColor=58A6FF)
 ![Assembly](https://img.shields.io/badge/Assembly-0d1f3c?style=flat-square&logoColor=58A6FF)
 
+</p>
+
 ### DevOps & Cloud
+
+<p align="center">
+
 ![AWS](https://img.shields.io/badge/Amazon_AWS-1a0000?style=flat-square&logo=amazonwebservices&logoColor=cc3333)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-1a0000?style=flat-square&logo=microsoftazure&logoColor=cc3333)
 ![GCP](https://img.shields.io/badge/Google_Cloud-1a0000?style=flat-square&logo=googlecloud&logoColor=cc3333)
@@ -178,7 +197,12 @@ me.say_hi()
 ![Vercel](https://img.shields.io/badge/Vercel-1a0000?style=flat-square&logo=vercel&logoColor=ffffff)
 ![Docker](https://img.shields.io/badge/Docker_(Learning)-1a0000?style=flat-square&logo=docker&logoColor=cc3333)
 
+</p>
+
 ### AI & Machine Learning
+
+<p align="center">
+
 ![PyTorch](https://img.shields.io/badge/PyTorch-0a1a0a?style=flat-square&logo=pytorch&logoColor=22c55e)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0a1a0a?style=flat-square&logo=scikitlearn&logoColor=22c55e)
 ![OpenCV](https://img.shields.io/badge/OpenCV-0a1a0a?style=flat-square&logo=opencv&logoColor=22c55e)
@@ -188,7 +212,12 @@ me.say_hi()
 ![Jupyter](https://img.shields.io/badge/Jupyter-0a1a0a?style=flat-square&logo=jupyter&logoColor=22c55e)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-0a1a0a?style=flat-square&logo=python&logoColor=22c55e)
 
+</p>
+
 ### Cybersecurity & Networking
+
+<p align="center">
+
 ![Cisco](https://img.shields.io/badge/Cisco-0d1f3c?style=flat-square&logo=cisco&logoColor=58A6FF)
 ![JWT](https://img.shields.io/badge/JWT-0d1f3c?style=flat-square&logo=jsonwebtokens&logoColor=58A6FF)
 ![WSL2](https://img.shields.io/badge/WSL2-0d1f3c?style=flat-square&logo=windows&logoColor=58A6FF)
@@ -196,7 +225,12 @@ me.say_hi()
 ![Postman](https://img.shields.io/badge/Postman-0d1f3c?style=flat-square&logo=postman&logoColor=58A6FF)
 ![Network QoS](https://img.shields.io/badge/Network_QoS-0d1f3c?style=flat-square&logoColor=58A6FF)
 
+</p>
+
 ### Frontend · Backend · Databases
+
+<p align="center">
+
 ![React](https://img.shields.io/badge/React-1a0000?style=flat-square&logo=react&logoColor=cc3333)
 ![Node.js](https://img.shields.io/badge/Node.js-1a0000?style=flat-square&logo=nodedotjs&logoColor=cc3333)
 ![Express](https://img.shields.io/badge/Express-1a0000?style=flat-square&logo=express&logoColor=ffffff)
@@ -208,12 +242,19 @@ me.say_hi()
 ![Oracle 21C](https://img.shields.io/badge/Oracle_21C-1a0000?style=flat-square&logo=oracle&logoColor=cc3333)
 ![WordPress](https://img.shields.io/badge/WordPress-1a0000?style=flat-square&logo=wordpress&logoColor=cc3333)
 
+</p>
+
 ### Tools & IDEs
+
+<p align="center">
+
 ![VS Code](https://img.shields.io/badge/VS_Code-0a1a0a?style=flat-square&logo=visualstudiocode&logoColor=22c55e)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-0a1a0a?style=flat-square&logo=visualstudio&logoColor=22c55e)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-0a1a0a?style=flat-square&logo=androidstudio&logoColor=22c55e)
 ![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-0a1a0a?style=flat-square&logo=cisco&logoColor=22c55e)
 ![LaTeX](https://img.shields.io/badge/LaTeX-0a1a0a?style=flat-square&logo=latex&logoColor=22c55e)
+
+</p>
 
 ---
 
@@ -221,19 +262,22 @@ me.say_hi()
 
 <div align="center">
 
+<table width="100%">
+<tr>
+<td align="center" width="50%">
 <img src="https://streak-stats.demolab.com?user=nayar-900&theme=tokyonight-duo&hide_border=true&background=0D1117&stroke=58A6FF&ring=FFA657&fire=FFA657&currStreakNum=FFFFFF&sideNums=8B949E&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=6" />
-
-</div>
-
-<div align="center">
-
+</td>
+<td align="center" width="50%">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=nayar-900&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=ffa657&point=58a6ff&area=true&area_color=1f6feb" />
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
-## Certifications  
+## Certifications
 
 <div align="center">
 
@@ -275,7 +319,7 @@ me.say_hi()
 
 <div align="center">
 
-| Core CS | Systems & Networks | Mathematics & Theory | 
+| Core CS | Systems & Networks | Mathematics & Theory |
 |:-:|:-:|:-:|
 | Data Structures | Computer Organization & AL | Discrete Structures |
 | Analysis of Algorithms | Computer Architecture | Theory of Automata |
@@ -286,7 +330,7 @@ me.say_hi()
 
 ---
 
-## Current Goals 
+## Current Goals
 
 ```text
 →  Master Docker, Kubernetes & cloud-native DevOps pipelines
@@ -300,8 +344,6 @@ me.say_hi()
 ---
 
 <div align="center">
-
-
 
 <br/>
 
