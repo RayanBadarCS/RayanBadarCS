@@ -1,22 +1,28 @@
 <div align="center">
 
+<table width="100%">
+<tr>
+<td width="58%" valign="middle">
 <img width="100%" src="https://svg-banners.vercel.app/api?type=glitch&text1=Rayan%20Badar&width=900&height=180&textColor1=58a6ff&textColor2=ffa657" />
-
-<h3>DevOps & Cloud &nbsp;·&nbsp; iii &nbsp;·&nbsp; Full Stack &nbsp;·&nbsp; AI Systems &nbsp;·&nbsp; Cybersecurity &nbsp;·&nbsp; SEO</h3>
+</td>
+<td width="42%" align="center" valign="middle">
+<h3>DevOps & Cloud &nbsp;·&nbsp; iii &nbsp;·&nbsp; Full Stack</h3>
+<h3>AI Systems &nbsp;·&nbsp; Cybersecurity &nbsp;·&nbsp; SEO</h3>
+<br/>
+![Profile Views](https://komarev.com/ghpvc/?username=nayar-900&label=Profile+Views&color=1a3a6b&style=flat-square)
+<br/>
+![GitHub](https://img.shields.io/badge/nayar--900-0d1117?style=flat-square&logo=github&logoColor=58a6ff)
+&nbsp;
+![Location](https://img.shields.io/badge/Bahawalpur%2C_Pakistan-0d1117?style=flat-square&logo=googlemaps&logoColor=58a6ff)
+</td>
+</tr>
+</table>
 
 <br/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=BS+Computer+Science+%E2%80%94+Namal+University+Mianwali+(2027);DevOps+Engineer+%7C+Cloud+Practitioner+(AWS+%26+Azure);Full+Stack+Web+Developer+(React+%7C+Node.js+%7C+Flask);AI+%26+ML+Systems+Builder+%7C+Cybersecurity+Enthusiast;IEEE+Publicity+Lead+%7C+AWS+Cloud+Club+Core+Member;SEO+Strategist+%7C+Technical+Blogger+at+nayarBlogs)](https://git.io/typing-svg)
 
 <br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=nayar-900&label=Profile+Views&color=1a3a6b&style=flat-square)
-&nbsp;
-![GitHub](https://img.shields.io/badge/nayar--900-0d1117?style=flat-square&logo=github&logoColor=58a6ff)
-&nbsp;
-![Location](https://img.shields.io/badge/Bahawalpur%2C_Pakistan-0d1117?style=flat-square&logo=googlemaps&logoColor=58a6ff)
-
-<br/><br/>
 
 <a href="https://www.linkedin.com/in/rayan-badar-b64542367/"><img src="https://img.shields.io/badge/LinkedIn-0a1628?style=for-the-badge&logo=linkedin&logoColor=58A6FF" /></a>
 &nbsp;
@@ -106,61 +112,44 @@ me.say_hi()
 
 ## Projects
 
-### AEGIS AI — An Automated Earthquake Geospatial Intelligence System
-
-> AI-based predictive model integrated with live USGS earthquake feeds for real-time disaster response.
-
-`Python` · `Streamlit` · `Scikit-learn` · `USGS API` · `Pandas` · `Geospatial Analysis` · `Data Processing`
-
-<br/>
-
----
-
-### TraceIt — Lost & Found Mobile Application
-
-> Android-native app with real-time Firebase sync for university-scale lost-and-found management.
-
-`Kotlin` · `Firebase` · `Firestore` · `FCM` · `MySQL` · `Android Studio` · `Mobile-First Design`
-
-<br/>
-
----
-
-### Smart City IoT Network with QoS
-
-> Enterprise-grade smart city network simulation with multi-layer IoT device integration and Quality of Service enforcement.
-
-`Cisco Packet Tracer` · `IoT Architecture` · `Network QoS` · `VLANs` · `Computer Networks`
-
-<br/>
-
----
-
-### Spam Ham Email Detection System
-
-> Naive Bayes classifier with a full NLP preprocessing pipeline and real-time prediction interface.
-
-`Python` · `Scikit-learn` · `Pandas` · `Matplotlib` · `NLP` · `Excel`
-
-<br/>
-
----
-
-### RISC-V Single-Cycle Processor
-
-> Custom CPU implementation in Verilog HDL — fully designed from instruction fetch to writeback stage.
-
-`Verilog` · `Digital Logic Design` · `Computer Architecture` · `HDL Simulation`
-
-<br/>
-
----
-
-### Shop-X — eCommerce Storefront
-
-> Responsive eCommerce frontend with dynamic product listings and clean component architecture.
-
-`HTML5` · `CSS3` · `JavaScript` · `Responsive Design`
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h4>AEGIS AI — An Automated Earthquake Geospatial Intelligence System</h4>
+<p>AI-based predictive model integrated with live USGS earthquake feeds for real-time disaster response.</p>
+<code>Python</code> · <code>Streamlit</code> · <code>Scikit-learn</code> · <code>USGS API</code> · <code>Pandas</code> · <code>Geospatial Analysis</code> · <code>Data Processing</code>
+</td>
+<td width="50%" valign="top">
+<h4>TraceIt — Lost & Found Mobile Application</h4>
+<p>Android-native app with real-time Firebase sync for university-scale lost-and-found management.</p>
+<code>Kotlin</code> · <code>Firebase</code> · <code>Firestore</code> · <code>FCM</code> · <code>MySQL</code> · <code>Android Studio</code> · <code>Mobile-First Design</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>Smart City IoT Network with QoS</h4>
+<p>Enterprise-grade smart city network simulation with multi-layer IoT device integration and Quality of Service enforcement.</p>
+<code>Cisco Packet Tracer</code> · <code>IoT Architecture</code> · <code>Network QoS</code> · <code>VLANs</code> · <code>Computer Networks</code>
+</td>
+<td width="50%" valign="top">
+<h4>Spam Ham Email Detection System</h4>
+<p>Naive Bayes classifier with a full NLP preprocessing pipeline and real-time prediction interface.</p>
+<code>Python</code> · <code>Scikit-learn</code> · <code>Pandas</code> · <code>Matplotlib</code> · <code>NLP</code> · <code>Excel</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>RISC-V Single-Cycle Processor</h4>
+<p>Custom CPU implementation in Verilog HDL — fully designed from instruction fetch to writeback stage.</p>
+<code>Verilog</code> · <code>Digital Logic Design</code> · <code>Computer Architecture</code> · <code>HDL Simulation</code>
+</td>
+<td width="50%" valign="top">
+<h4>Shop-X — eCommerce Storefront</h4>
+<p>Responsive eCommerce frontend with dynamic product listings and clean component architecture.</p>
+<code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code> · <code>Responsive Design</code>
+</td>
+</tr>
+</table>
 
 ---
 
