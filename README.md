@@ -221,13 +221,13 @@ me.say_hi()
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=nayar-900&theme=tokyonight-duo&hide_border=true&background=0D1117&stroke=58A6FF&ring=FFA657&fire=FFA657&currStreakNum=FFFFFF&sideNums=8B949E&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=6" />
+<img src="https://streak-stats.demolab.com?user=RayanBadarCS&theme=tokyonight-duo&hide_border=true&background=0D1117&stroke=58A6FF&ring=FFA657&fire=FFA657&currStreakNum=FFFFFF&sideNums=8B949E&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=6" alt="Rayan Badar’s GitHub contribution streak" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nayar-900&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=ffa657&point=58a6ff&area=true&area_color=1f6feb" />
+<img src="https://github.pumbas.net/api/contributions/RayanBadarCS?colour=58A6FF&bgColour=0D1117&dotColour=FFA657&days=31&borderRadius=6" alt="Rayan Badar’s GitHub contribution activity graph" />
 
 </div>
 
