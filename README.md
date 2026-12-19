@@ -1,20 +1,35 @@
 <div align="center">
-  <img src="assets/profile-header.svg" width="100%" alt="Rayan Badar · @RayanBadarCS" />
-  <p><strong>Cloud &amp; DevOps · Full-Stack Development · Applied AI</strong></p>
-  <p>Computer Science student at Namal University Mianwali · Bahawalpur, Pakistan</p>
-  <p>
-    <strong>Featured work</strong> ·
-    <a href="https://github.com/RayanBadarCS/robust-log-analyzer-cli">Log Analyzer</a> ·
-    <a href="https://github.com/RayanBadarCS/AEGIS-AI">AEGIS AI</a> ·
-    <a href="https://github.com/RayanBadarCS/Portfolio">Portfolio</a>
-  </p>
-  <p>
-    <a href="https://www.linkedin.com/in/rayan-badar-b64542367/">LinkedIn</a> ·
-    <a href="mailto:rayanbadar900@gmail.com">Email</a> ·
-    <a href="https://linktr.ee/nayar_900">Linktree</a> ·
-    <a href="https://www.upwork.com/freelancers/~012f7aa1fc04a1b33c">Upwork</a>
-  </p>
-</div>
+
+<img width="100%" src="https://svg-banners.vercel.app/api?type=glitch&text1=Rayan%20Badar&width=900&height=180&textColor1=58a6ff&textColor2=ffa657" />
+
+<h3>DevOps & Cloud &nbsp;·&nbsp; iii &nbsp;·&nbsp; Full Stack &nbsp;·&nbsp; AI Systems &nbsp;·&nbsp; Cybersecurity &nbsp;·&nbsp; SEO</h3>   
+
+<br/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=BS+Computer+Science+%E2%80%94+Namal+University+Mianwali+(2027);DevOps+Engineer+%7C+Cloud+Practitioner+(AWS+%26+Azure);Full+Stack+Web+Developer+(React+%7C+Node.js+%7C+Flask);AI+%26+ML+Systems+Builder+%7C+Cybersecurity+Enthusiast;IEEE+Publicity+Lead+%7C+AWS+Cloud+Club+Core+Member;SEO+Strategist+%7C+Technical+Blogger+at+nayarBlogs)](https://git.io/typing-svg)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=nayar-900&label=Profile+Views&color=1a3a6b&style=flat-square)
+&nbsp;
+
+![GitHub](https://img.shields.io/badge/nayar--900-0d1117?style=flat-square&logo=github&logoColor=58a6ff)
+&nbsp;
+![Location](https://img.shields.io/badge/Bahawalpur%2C_Pakistan-0d1117?style=flat-square&logo=googlemaps&logoColor=58a6ff)
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/rayan-badar-b64542367/"><img src="https://img.shields.io/badge/LinkedIn-0a1628?style=for-the-badge&logo=linkedin&logoColor=58A6FF" /></a>
+&nbsp;
+<a href="mailto:rayanbadar900@gmail.com"><img src="https://img.shields.io/badge/Email-0a1628?style=for-the-badge&logo=gmail&logoColor=cc3333" /></a>
+&nbsp;
+<a href="https://github.com/nayar-900"><img src="https://img.shields.io/badge/GitHub-0a1628?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
+&nbsp;
+<a href="https://linktr.ee/nayar_900"><img src="https://img.shields.io/badge/Linktree-0a1628?style=for-the-badge&logo=linktree&logoColor=22c55e" /></a>
+&nbsp;
+<a href="https://www.upwork.com/freelancers/~012f7aa1fc04a1b33c"><img src="https://img.shields.io/badge/Upwork-0a1628?style=for-the-badge&logo=upwork&logoColor=22c55e" /></a>
+
+</div> 
 
 ---
 
