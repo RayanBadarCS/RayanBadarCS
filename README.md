@@ -1,55 +1,241 @@
-<h1 align="center">Rayan Badar</h1>
+<div align="center">
 
-<p align="center"><strong>Cloud &amp; DevOps · Python tooling · Applied machine learning</strong></p>
+<img width="100%" src="https://svg-banners.vercel.app/api?type=glitch&text1=Rayan%20Badar&width=900&height=180&textColor1=58a6ff&textColor2=ffa657" />
 
-<p align="center">
-  <a href="https://github.com/RayanBadarCS/Portfolio">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/rayan-badar-b64542367/">LinkedIn</a> ·
-  <a href="https://linktr.ee/nayar_900">Linktree</a> ·
-  <a href="https://www.upwork.com/freelancers/~012f7aa1fc04a1b33c">Upwork</a> ·
-  <a href="mailto:rayanbadar900@gmail.com">Email</a>
-</p>
+<h3>DevOps & Cloud &nbsp;·&nbsp; iii &nbsp;·&nbsp; Full Stack &nbsp;·&nbsp; AI Systems &nbsp;·&nbsp; Cybersecurity &nbsp;·&nbsp; SEO</h3>   
 
-I'm a computer science student at Namal University Mianwali (2023–2027). I build tools for working with messy data, from server logs to live earthquake feeds. I'm developing my cloud and DevOps skills and open to engineering roles and project collaborations.
+<br/>
 
-## Selected projects
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=BS+Computer+Science+%E2%80%94+Namal+University+Mianwali+(2027);DevOps+Engineer+%7C+Cloud+Practitioner+(AWS+%26+Azure);Full+Stack+Web+Developer+(React+%7C+Node.js+%7C+Flask);AI+%26+ML+Systems+Builder+%7C+Cybersecurity+Enthusiast;IEEE+Publicity+Lead+%7C+AWS+Cloud+Club+Core+Member;SEO+Strategist+%7C+Technical+Blogger+at+nayarBlogs)](https://git.io/typing-svg)
 
-| Project | What you can explore |
-| --- | --- |
-| [Robust Log Analyzer CLI](https://github.com/RayanBadarCS/robust-log-analyzer-cli) | A Python CLI that summarizes mixed-format server logs, reports slow endpoints, and counts malformed records. |
-| [AEGIS AI](https://github.com/RayanBadarCS/AEGIS-AI) | An earthquake response prototype that combines live USGS feeds, a machine learning model, and geospatial routing. |
-| [TraceIt](https://github.com/RayanBadarCS/TraceIt-a-Lost-and-Found-Management-Application) | A Kotlin and Firebase lost-and-found app with item listings, chat, and moderation tools. |
-| [Resono](https://github.com/RayanBadarCS/Resono-voice-recorder-app) | An Android voice recorder built with Kotlin and Jetpack Compose, with playback and recording management. |
-| [RISC-V Processor](https://github.com/RayanBadarCS/RISC-V-Processor) | A single-cycle processor implementation in Verilog. |
+<br/>
 
-**More projects:** [Spam and ham email classifier](https://github.com/RayanBadarCS/Spam-Ham-Email-Detection-using-Naive-Bayes-Theorem) · [Shop-X storefront](https://github.com/RayanBadarCS/Shop-X-Task-3-IP) · Smart city IoT network simulation with VLANs and QoS in Cisco Packet Tracer
+![Profile Views](https://komarev.com/ghpvc/?username=nayar-900&label=Profile+Views&color=1a3a6b&style=flat-square)
+&nbsp;
 
-## Leadership and community
+![GitHub](https://img.shields.io/badge/nayar--900-0d1117?style=flat-square&logo=github&logoColor=58a6ff)
+&nbsp;
+![Location](https://img.shields.io/badge/Bahawalpur%2C_Pakistan-0d1117?style=flat-square&logo=googlemaps&logoColor=58a6ff)
 
-- **IEEE Namal Student Branch** — Vice Chairperson since September 2026. Publicity & Public Visibility Lead since June 2025.
-- **IEEE PSYWSC ’25** — Second place in the national coding competition.
-- **AWS Namal Cloud Club** — Core member.
-- **Aspire Leadership Program** — Cohort 4 alumnus.
-- **IEEE Day ’25 and YESIST ’26** — Ambassador.
+<br/><br/>
 
-<details>
-<summary>More community roles</summary>
+<a href="https://www.linkedin.com/in/rayan-badar-b64542367/"><img src="https://img.shields.io/badge/LinkedIn-0a1628?style=for-the-badge&logo=linkedin&logoColor=58A6FF" /></a>
+&nbsp;
+<a href="mailto:rayanbadar900@gmail.com"><img src="https://img.shields.io/badge/Email-0a1628?style=for-the-badge&logo=gmail&logoColor=cc3333" /></a>
+&nbsp;
+<a href="https://github.com/nayar-900"><img src="https://img.shields.io/badge/GitHub-0a1628?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
+&nbsp;
+<a href="https://linktr.ee/nayar_900"><img src="https://img.shields.io/badge/Linktree-0a1628?style=for-the-badge&logo=linktree&logoColor=22c55e" /></a>
+&nbsp;
+<a href="https://www.upwork.com/freelancers/~012f7aa1fc04a1b33c"><img src="https://img.shields.io/badge/Upwork-0a1628?style=for-the-badge&logo=upwork&logoColor=22c55e" /></a>
 
-- Social Media Head, IEEE SAC Islamabad
-- Marketing Head, Namal Dramatics Club
-- Head of Marketing, DEN Namal (July 2024–May 2025)
+</div> 
 
-</details>
+---
 
-## Tools and learning
+<div align="center">
 
-- **Cloud and operations:** Linux, Bash, Git, AWS, Azure, and Google Cloud. Currently building skills in Docker, Kubernetes, and CI/CD.
-- **Data and machine learning:** Python, Pandas, scikit-learn, Streamlit, PyTorch, and OpenCV.
-- **Application development:** Kotlin, Jetpack Compose, Firebase, JavaScript, React, Node.js, Flask, and SQL.
-- **Systems and networks:** C++, Verilog, Cisco Packet Tracer, VLANs, and QoS.
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/2nd%20Place-1a3a6b?style=for-the-badge" /><br/><br/>
+<strong>IEEE PSYWSC'25</strong><br/>
+National Coding Competition<br/>
+<sub>IEEE Namal Student Branch</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/Vice%20Chair-0a2a3a?style=for-the-badge" /><br/><br/>
+<strong>IEEE Namal Branch</strong><br/>
+Vice Chair-Person<br/>
+<sub>Sep 2026 – Present</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/Cohort%204%20Alumni-0a2a1a?style=for-the-badge" /><br/><br/>
+<strong>ASPIRE Leadership</strong><br/>
+Program Graduate<br/>
+<sub>ASPIRE Institute</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/Ambassador-6b1a1a?style=for-the-badge" /><br/><br/>
+<strong>IEEE Day'25 and YESIST'26</strong><br/>
+Global IEEE Initiatives<br/>
+<sub>IEEE International</sub>
+</td>
+</tr>
+</table>
 
-<details>
-<summary>Certifications, training, and coursework</summary>
+</div>
+
+---
+
+## About Me
+
+```python
+class RayanBadar:
+    def __init__(self):
+        self.name         = "Rayan Badar"
+        self.location     = "Bahawalpur, Pakistan"
+        self.university   = "Namal University Mianwali — BSCS (2023–2027)"
+        self.gpa          = "3.04 / 4.00"
+        self.roles        = [
+            "DevOps & Cloud Engineer",        # primary focus / Main Field
+            "Full Stack Developer",           # React · Node.js · Flask
+            "AI & ML Systems Builder",        # PyTorch · Scikit-learn · OpenCV
+            "Cybersecurity Enthusiast",       # Networks · IoT Security · WSL2
+            "SEO Strategist",                 # Off-Page · Technical · Content
+        ]
+        self.communities  = [
+            "IEEE Namal Student Branch",      # Publicity & Visibility Lead
+            "AWS Namal Cloud Club",           # Core Member
+            "DEN Namal",                      # Head of Marketing
+        ]
+        self.currently    = "Building cloud-native pipelines & AI systems"
+        self.open_to      = ["DevOps roles", "Freelance engineering", "AI product collaboration"]
+        self.contact      = "rayanbadar900@gmail.com"
+
+    def say_hi(self):
+        print("Results-driven CS student building real solutions —")
+        print("from AI-powered disaster systems to cloud pipelines and IoT networks.")
+
+me = RayanBadar()
+me.say_hi()
+```
+
+---
+
+## Projects
+
+### AEGIS AI — An Automated Earthquake Geospatial Intelligence System 
+
+> AI-based predictive model integrated with live USGS earthquake feeds for real-time disaster response.
+
+`Python` · `Streamlit` · `Scikit-learn` · `USGS API` · `Pandas` · `Geospatial Analysis` · `Data Processing`
+
+---
+
+### TraceIt — Lost & Found Mobile Application     
+
+> Android-native app with real-time Firebase sync for university-scale lost-and-found management. 
+
+`Kotlin` · `Firebase` · `Firestore` · `FCM` · `MySQL` · `Android Studio` · `Mobile-First Design`
+
+---
+
+### Smart City IoT Network with QoS
+
+> Enterprise-grade smart city network simulation with multi-layer IoT device integration and Quality of Service enforcement.
+
+`Cisco Packet Tracer` · `IoT Architecture` · `Network QoS` · `VLANs` · `Computer Networks`
+
+---
+
+### Spam Ham Email Detection System
+
+> Naive Bayes classifier with a full NLP preprocessing pipeline and real-time prediction interface.
+
+`Python` · `Scikit-learn` · `Pandas` · `Matplotlib` · `NLP` · `Excel`
+
+---
+
+### RISC-V Single-Cycle Processor
+
+> Custom CPU implementation in Verilog HDL — fully designed from instruction fetch to writeback stage.
+
+`Verilog` · `Digital Logic Design` · `Computer Architecture` · `HDL Simulation`
+
+---
+
+### Shop-X — eCommerce Storefront 
+
+> Responsive eCommerce frontend with dynamic product listings and clean component architecture.
+
+`HTML5` · `CSS3` · `JavaScript` · `Responsive Design`
+
+---
+
+## Tech Stack
+
+### Languages
+![Python](https://img.shields.io/badge/Python-0d1f3c?style=flat-square&logo=python&logoColor=58A6FF)
+![C++](https://img.shields.io/badge/C++-0d1f3c?style=flat-square&logo=c%2B%2B&logoColor=58A6FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1f3c?style=flat-square&logo=javascript&logoColor=58A6FF)
+![SQL](https://img.shields.io/badge/SQL-0d1f3c?style=flat-square&logo=mysql&logoColor=58A6FF)
+![HTML5](https://img.shields.io/badge/HTML5-0d1f3c?style=flat-square&logo=html5&logoColor=58A6FF)
+![CSS3](https://img.shields.io/badge/CSS3-0d1f3c?style=flat-square&logo=css3&logoColor=58A6FF)
+![Bash](https://img.shields.io/badge/Bash-0d1f3c?style=flat-square&logo=gnubash&logoColor=58A6FF)
+![Kotlin](https://img.shields.io/badge/Kotlin-0d1f3c?style=flat-square&logo=kotlin&logoColor=58A6FF)
+![Verilog](https://img.shields.io/badge/Verilog-0d1f3c?style=flat-square&logoColor=58A6FF)
+![Assembly](https://img.shields.io/badge/Assembly-0d1f3c?style=flat-square&logoColor=58A6FF)
+
+### DevOps & Cloud
+![AWS](https://img.shields.io/badge/Amazon_AWS-1a0000?style=flat-square&logo=amazonwebservices&logoColor=cc3333)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-1a0000?style=flat-square&logo=microsoftazure&logoColor=cc3333)
+![GCP](https://img.shields.io/badge/Google_Cloud-1a0000?style=flat-square&logo=googlecloud&logoColor=cc3333)
+![Linux](https://img.shields.io/badge/Linux-1a0000?style=flat-square&logo=linux&logoColor=cc3333)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-1a0000?style=flat-square&logo=ubuntu&logoColor=cc3333)
+![Git](https://img.shields.io/badge/Git-1a0000?style=flat-square&logo=git&logoColor=cc3333)
+![GitHub](https://img.shields.io/badge/GitHub-1a0000?style=flat-square&logo=github&logoColor=ffffff)
+![Vercel](https://img.shields.io/badge/Vercel-1a0000?style=flat-square&logo=vercel&logoColor=ffffff)
+![Docker](https://img.shields.io/badge/Docker_(Learning)-1a0000?style=flat-square&logo=docker&logoColor=cc3333)
+
+### AI & Machine Learning
+![PyTorch](https://img.shields.io/badge/PyTorch-0a1a0a?style=flat-square&logo=pytorch&logoColor=22c55e)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0a1a0a?style=flat-square&logo=scikitlearn&logoColor=22c55e)
+![OpenCV](https://img.shields.io/badge/OpenCV-0a1a0a?style=flat-square&logo=opencv&logoColor=22c55e)
+![NumPy](https://img.shields.io/badge/NumPy-0a1a0a?style=flat-square&logo=numpy&logoColor=22c55e)
+![Pandas](https://img.shields.io/badge/Pandas-0a1a0a?style=flat-square&logo=pandas&logoColor=22c55e)
+![SciPy](https://img.shields.io/badge/SciPy-0a1a0a?style=flat-square&logo=scipy&logoColor=22c55e)
+![Jupyter](https://img.shields.io/badge/Jupyter-0a1a0a?style=flat-square&logo=jupyter&logoColor=22c55e)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0a1a0a?style=flat-square&logo=python&logoColor=22c55e)
+
+### Cybersecurity & Networking
+![Cisco](https://img.shields.io/badge/Cisco-0d1f3c?style=flat-square&logo=cisco&logoColor=58A6FF)
+![JWT](https://img.shields.io/badge/JWT-0d1f3c?style=flat-square&logo=jsonwebtokens&logoColor=58A6FF)
+![WSL2](https://img.shields.io/badge/WSL2-0d1f3c?style=flat-square&logo=windows&logoColor=58A6FF)
+![Firebase](https://img.shields.io/badge/Firebase-0d1f3c?style=flat-square&logo=firebase&logoColor=58A6FF)
+![Postman](https://img.shields.io/badge/Postman-0d1f3c?style=flat-square&logo=postman&logoColor=58A6FF)
+![Network QoS](https://img.shields.io/badge/Network_QoS-0d1f3c?style=flat-square&logoColor=58A6FF)
+
+### Frontend · Backend · Databases
+![React](https://img.shields.io/badge/React-1a0000?style=flat-square&logo=react&logoColor=cc3333)
+![Node.js](https://img.shields.io/badge/Node.js-1a0000?style=flat-square&logo=nodedotjs&logoColor=cc3333)
+![Express](https://img.shields.io/badge/Express-1a0000?style=flat-square&logo=express&logoColor=ffffff)
+![Flask](https://img.shields.io/badge/Flask-1a0000?style=flat-square&logo=flask&logoColor=ffffff)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-1a0000?style=flat-square&logo=tailwindcss&logoColor=cc3333)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-1a0000?style=flat-square&logo=bootstrap&logoColor=cc3333)
+![MongoDB](https://img.shields.io/badge/MongoDB-1a0000?style=flat-square&logo=mongodb&logoColor=cc3333)
+![MySQL](https://img.shields.io/badge/MySQL-1a0000?style=flat-square&logo=mysql&logoColor=cc3333)
+![Oracle 21C](https://img.shields.io/badge/Oracle_21C-1a0000?style=flat-square&logo=oracle&logoColor=cc3333)
+![WordPress](https://img.shields.io/badge/WordPress-1a0000?style=flat-square&logo=wordpress&logoColor=cc3333)
+
+### Tools & IDEs
+![VS Code](https://img.shields.io/badge/VS_Code-0a1a0a?style=flat-square&logo=visualstudiocode&logoColor=22c55e)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-0a1a0a?style=flat-square&logo=visualstudio&logoColor=22c55e)
+![Android Studio](https://img.shields.io/badge/Android_Studio-0a1a0a?style=flat-square&logo=androidstudio&logoColor=22c55e)
+![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-0a1a0a?style=flat-square&logo=cisco&logoColor=22c55e)
+![LaTeX](https://img.shields.io/badge/LaTeX-0a1a0a?style=flat-square&logo=latex&logoColor=22c55e)
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=nayar-900&theme=tokyonight-duo&hide_border=true&background=0D1117&stroke=58A6FF&ring=FFA657&fire=FFA657&currStreakNum=FFFFFF&sideNums=8B949E&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=6" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nayar-900&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=ffa657&point=58a6ff&area=true&area_color=1f6feb" />
+
+</div>
+
+---
+
+## Certifications  
+
+<div align="center">
 
 | Certification | Issuer |
 |:--|:--|
@@ -63,6 +249,32 @@ I'm a computer science student at Namal University Mianwali (2023–2027). I bui
 | AI Integrated Leadership Program | ASPIRE Institute |
 | HEC Gen AI Training | Pak Angels |
 
+</div>
+
+---
+
+## Community & Leadership
+
+<div align="center">
+
+| Role | Organization | Period |
+|:--|:--|:--|
+| Publicity & Public Visibility Lead | IEEE Namal Student Branch | Jun 2025 – Present |
+| Core Member | AWS Namal Cloud Club | Dec 2025 – Present |
+| Ambassador | IEEE Day'25 & YESIST'26 | Jul 2025 – Present |
+| Social Media Head | IEEE SAC Islamabad | Present |
+| Head of Marketing | DEN Namal | Jul 2024 – May 2025 |
+| Marketing Head | Namal Dramatics Club | Oct 2025 – Present |
+| Cohort 4 Alumnus | ASPIRE Leadership Program | Aug–Oct 2025 |
+
+</div>
+
+---
+
+## Relevant Coursework
+
+<div align="center">
+
 | Core CS | Systems & Networks | Mathematics & Theory | 
 |:-:|:-:|:-:|
 | Data Structures | Computer Organization & AL | Discrete Structures |
@@ -70,4 +282,43 @@ I'm a computer science student at Namal University Mianwali (2023–2027). I bui
 | Object Oriented Programming | Digital Logic Design | Software Engineering |
 | Database Systems | Information Communication Technology | Programming Fundamentals |
 
-</details>
+</div>
+
+---
+
+## Current Goals 
+
+```text
+→  Master Docker, Kubernetes & cloud-native DevOps pipelines
+→  Achieve AWS Cloud Practitioner / Azure Fundamentals certification
+→  Build production-grade AI systems with measurable real-world impact
+→  Contribute meaningfully to open-source security and ML projects
+→  Expand expertise in Cybersecurity and ethical hacking
+→  Grow as a full-cycle freelance engineer on Upwork & Fiverr
+```
+
+---
+
+<div align="center">
+
+
+
+<br/>
+
+![footer](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png)
+
+<h4>Building systems that solve problems.</h4>
+
+<sub>DevOps &amp; Cloud &nbsp;&middot;&nbsp; Full Stack &nbsp;&middot;&nbsp; AI Systems &nbsp;&middot;&nbsp; Cybersecurity &nbsp;&middot;&nbsp; Open to Collaboration</sub>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/rayan-badar-b64542367/"><img src="https://img.shields.io/badge/LinkedIn-0a1628?style=for-the-badge&logo=linkedin&logoColor=58A6FF" /></a>
+&nbsp;
+<a href="mailto:rayanbadar900@gmail.com"><img src="https://img.shields.io/badge/Email-0a1628?style=for-the-badge&logo=gmail&logoColor=cc3333" /></a>
+&nbsp;
+<a href="https://linktr.ee/nayar_900"><img src="https://img.shields.io/badge/Linktree-0a1628?style=for-the-badge&logo=linktree&logoColor=22c55e" /></a>
+&nbsp;
+<a href="https://www.upwork.com/freelancers/~012f7aa1fc04a1b33c"><img src="https://img.shields.io/badge/Upwork-0a1628?style=for-the-badge&logo=upwork&logoColor=22c55e" /></a>
+
+</div>
