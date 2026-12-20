@@ -302,17 +302,30 @@ These are selected credentials from my public [Credly profile](https://www.credl
 
 ---
 
-## Community & Leadership
+<div align="center">
 
-| Role | Organization | Period |
-|:--|:--|:--:|
-| **Vice Chair-Person** | IEEE Namal Student Branch | `Oct 2026 – Present` |
-| **Core Member** | AWS Namal Cloud Club | `Dec 2025 – Present` |
-| **Ambassador** | IEEE Day'25 & YESIST'26 | `Jul 2025 – Present` |
-| **Social Media Head** | IEEE SAC Islamabad | `Present` |
-| **Head of Marketing** | DEN Namal | `Jul 2024 – May 2025` |
-| **Marketing Head** | Namal Dramatics Club | `Oct 2025 – Present` |
-| **Cohort 4 Alumnus** | ASPIRE Leadership Program | `Aug–Oct 2025` |
+<h2>Community &amp; Leadership</h2>
+
+<table>
+<thead>
+<tr>
+<th align="center">Role</th>
+<th align="center">Organization</th>
+<th align="center">Period</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="center"><strong>Vice Chair-Person</strong></td><td align="center">IEEE Namal Student Branch</td><td align="center"><code>Oct 2026 – Present</code></td></tr>
+<tr><td align="center"><strong>Core Member</strong></td><td align="center">AWS Namal Cloud Club</td><td align="center"><code>Dec 2025 – Present</code></td></tr>
+<tr><td align="center"><strong>Ambassador</strong></td><td align="center">IEEE Day'25 &amp; YESIST'26</td><td align="center"><code>Jul 2025 – Present</code></td></tr>
+<tr><td align="center"><strong>Social Media Head</strong></td><td align="center">IEEE SAC Islamabad</td><td align="center"><code>Present</code></td></tr>
+<tr><td align="center"><strong>Head of Marketing</strong></td><td align="center">DEN Namal</td><td align="center"><code>Jul 2024 – May 2025</code></td></tr>
+<tr><td align="center"><strong>Marketing Head</strong></td><td align="center">Namal Dramatics Club</td><td align="center"><code>Oct 2025 – Present</code></td></tr>
+<tr><td align="center"><strong>Cohort 4 Alumnus</strong></td><td align="center">ASPIRE Leadership Program</td><td align="center"><code>Aug–Oct 2025</code></td></tr>
+</tbody>
+</table>
+
+</div>
 
 ---
 
