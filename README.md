@@ -233,7 +233,7 @@ me.say_hi()
 
 ---
 
-## 🏅 Google Developer Badges
+## Google Developer Badges
 
 <p align="center">
   <a href="https://developers.google.com/profile/badges/nvidia-developer" title="Google Cloud &amp; NVIDIA community member"><img src="https://developers.google.com/static/profile/badges/nvidia-developer/badge.svg" width="78" height="78" alt="Google Cloud &amp; NVIDIA community member" /></a>&nbsp;
