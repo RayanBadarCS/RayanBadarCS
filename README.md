@@ -302,7 +302,7 @@ These are selected credentials from my public [Credly profile](https://www.credl
 
 ---
 
-## Community &amp; Leadership
+## Community & Leadership
 
 <div align="center">
 
