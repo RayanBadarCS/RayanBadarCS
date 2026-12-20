@@ -237,7 +237,7 @@ me.say_hi()
 
 <p align="center">
   <a href="https://developers.google.com/profile/badges/nvidia-developer" title="Google Cloud &amp; NVIDIA community member"><img src="https://developers.google.com/static/profile/badges/nvidia-developer/badge.svg" width="78" height="78" alt="Google Cloud &amp; NVIDIA community member" /></a>&nbsp;
-  <a href="https://developers.google.com/profile/badges/events/io/2026/registered" title="I/O 2026 - Registered"><img src="https://developers.google.com/static/profile/badges/events/io/2026/registered/badge.svg" width="78" height="78" alt="I/O 2026 - Registered" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/events/io/2026/registered" title="I/O 2026 - Registered"><img src="assets/google-io-2026-registered.svg" width="78" height="78" alt="I/O 2026 - Registered" /></a>&nbsp;
   <a href="https://developers.google.com/profile/badges/community/gdg/chapter/member/gdg-live-pakistan" title="GDG Live Pakistan Member"><img src="https://developers.google.com/static/profile/badges/community/gdg/chapter/badge.svg" width="78" height="78" alt="GDG Live Pakistan Member" /></a>&nbsp;
   <a href="https://developers.google.com/profile/badges/community/gdg/member" title="Google Developer Group member"><img src="https://developers.google.com/static/profile/badges/community/gdg/member/badge.svg" width="78" height="78" alt="Google Developer Group member" /></a>&nbsp;
   <a href="https://developers.google.com/profile/badges/activity/android/install-android-studio-rabbit" title="Android Studio - Rabbit releases"><img src="https://developers.google.com/static/profile/badges/activity/android/install-android-studio-rabbit/badge.png" width="78" height="78" alt="Android Studio - Rabbit releases" /></a>&nbsp;
