@@ -254,6 +254,32 @@ These are my most relevant cloud, AI, developer-tool, and platform badges. [View
 </p>
 
 
+
+## Featured Credly Badges
+
+
+
+These are selected credentials from my public [Credly profile](https://www.credly.com/users/rayan-badar.a686888a), focused on cloud, DevOps, AI, security, and systems development.
+
+
+
+<p align="center">
+  <a href="https://www.credly.com/badges/4f73888b-d850-4d2c-8187-efdb7e272a3b/public_url" title="AMD ROCm Certified Associate"><img src="https://images.credly.com/images/cc8d77e0-0fb9-4c29-b326-2cb9776bfd4c/blob" width="78" height="78" alt="AMD ROCm Certified Associate" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/b7823972-ec87-429f-9001-f1c03dd58f10/public_url" title="Build a Secure Google Cloud Network Skill Badge"><img src="https://images.credly.com/images/e1131ae3-4a52-4af1-9801-b7853767cf79/image.png" width="78" height="78" alt="Build a Secure Google Cloud Network Skill Badge" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/d7dafef7-c3d7-4d4c-8293-b864599f9a7d/public_url" title="Mitigate Threats and Vulnerabilities with Security Command Center Skill Badge"><img src="https://images.credly.com/images/122ab775-7bbd-4167-a3b5-5dd92b4e02f6/image.png" width="78" height="78" alt="Mitigate Threats and Vulnerabilities with Security Command Center Skill Badge" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/c1908fb1-fcf9-4c19-a9bd-3a2bd34b6307/public_url" title="Develop Serverless Applications on Cloud Run Skill Badge"><img src="https://images.credly.com/images/71b9b0df-64f1-4c0a-867f-942e2a5a5a14/image.png" width="78" height="78" alt="Develop Serverless Applications on Cloud Run Skill Badge" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/59120bb6-0118-453a-814d-973e626149e6/public_url" title="Implement Cloud Security Fundamentals on Google Cloud Skill Badge"><img src="https://images.credly.com/images/f1dbea96-0ef4-4857-bb85-3d208a82de10/image.png" width="78" height="78" alt="Implement Cloud Security Fundamentals on Google Cloud Skill Badge" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/c6b1bcff-b78d-489c-9c59-7b26bb3bbd39/public_url" title="Implement DevOps Workflows in Google Cloud Skill Badge"><img src="https://images.credly.com/images/7514501c-47e3-4766-a833-2f45eacdf615/image.png" width="78" height="78" alt="Implement DevOps Workflows in Google Cloud Skill Badge" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.credly.com/badges/1aa0e590-330d-4c05-bd03-318199a30d43/public_url" title="Implement CI/CD Pipelines on Google Cloud Skill Badge"><img src="https://images.credly.com/images/0daf1b0e-28c3-4102-96cf-e9d5f9213cc3/image.png" width="78" height="78" alt="Implement CI/CD Pipelines on Google Cloud Skill Badge" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/6a75a7f7-407a-4a71-96cc-f7d239577d3a/public_url" title="Manage Kubernetes in Google Cloud Skill Badge"><img src="https://images.credly.com/images/20cd679d-43c3-460e-979a-8feba38eaba6/image.png" width="78" height="78" alt="Manage Kubernetes in Google Cloud Skill Badge" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/7ba98a4b-1f61-42bb-8ddc-f4ae943b852b/public_url" title="Deploy Multi-Agent Architectures"><img src="https://images.credly.com/images/5b442afe-30bb-441f-a900-e78910db2116/blob" width="78" height="78" alt="Deploy Multi-Agent Architectures" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/2cbde2d8-fc28-43bd-8d0d-6c38fb22d93e/public_url" title="Privileged Access with IAM"><img src="https://images.credly.com/images/ea6d4987-883b-4ef7-84f4-1cc5c1c2b6b0/blob" width="78" height="78" alt="Privileged Access with IAM" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/49f8208e-f902-4516-8b03-6fae7ebdbfb5/public_url" title="Engineer AI Agents with Agent Development Kit (ADK)"><img src="https://images.credly.com/images/000655a5-3837-4c38-b906-2eb9c059ab36/blob" width="78" height="78" alt="Engineer AI Agents with Agent Development Kit (ADK)" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/564c29c3-7c67-47c2-a5a1-62c35186d382/public_url" title="AWS SBG Core Team Member Badge"><img src="https://images.credly.com/images/94475512-f247-408f-9809-9e1f93c60c18/blob" width="78" height="78" alt="AWS SBG Core Team Member Badge" /></a>
+</p>
 ---
 
 ## Certifications  
