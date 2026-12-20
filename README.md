@@ -233,6 +233,33 @@ me.say_hi()
 
 ---
 
+## 🏅 Google Developer Badges
+
+<p align="center">
+  <a href="https://developers.google.com/profile/badges/nvidia-developer?u=nayar" title="Google Cloud &amp; NVIDIA community member"><img src="https://developers.google.com/static/profile/badges/nvidia-developer/badge.svg" width="78" height="78" alt="Google Cloud &amp; NVIDIA community member" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/events/io/2026/registered?u=nayar" title="I/O 2026 - Registered"><img src="https://developers.google.com/static/profile/badges/events/io/2026/registered/badge.svg" width="78" height="78" alt="I/O 2026 - Registered" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/community/gdg/chapter/member/gdg-live-pakistan?u=nayar" title="GDG Live Pakistan Member"><img src="https://developers.google.com/static/profile/badges/community/gdg/chapter/badge.svg" width="78" height="78" alt="GDG Live Pakistan Member" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/community/gdg/member?u=nayar" title="Google Developer Group member"><img src="https://developers.google.com/static/profile/badges/community/gdg/member/badge.svg" width="78" height="78" alt="Google Developer Group member" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/activity/android/install-android-studio-rabbit?u=nayar" title="Android Studio - Rabbit releases"><img src="https://developers.google.com/static/profile/badges/activity/android/install-android-studio-rabbit/badge.png" width="78" height="78" alt="Android Studio - Rabbit releases" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/activity/android/install-android-studio?u=nayar" title="Android Studio User"><img src="https://developers.google.com/static/profile/badges/activity/android/install-android-studio/badge.svg" width="78" height="78" alt="Android Studio User" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/activity/chrome-devtools/chrome-devtools-user?u=nayar" title="Chrome DevTools User"><img src="https://developers.google.com/static/profile/badges/activity/chrome-devtools/chrome-devtools-user/badge.svg" width="78" height="78" alt="Chrome DevTools User" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/community/gear/agent-intro?u=nayar" title="GEAR Intro to Agents"><img src="https://developers.google.com/static/profile/badges/community/gear/agent-intro/badge.svg" width="78" height="78" alt="GEAR Intro to Agents" /></a>
+</p>
+
+<p align="center">
+  <a href="https://developers.google.com/profile/badges/community/gear/agent-build?u=nayar" title="GEAR Building Production-Ready Agents"><img src="https://developers.google.com/static/profile/badges/community/gear/agent-build/badge.svg" width="78" height="78" alt="GEAR Building Production-Ready Agents" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/community/innovators/maps?u=nayar" title="Google Maps Platform Innovators"><img src="https://developers.google.com/static/profile/badges/community/innovators/maps/badge.svg" width="78" height="78" alt="Google Maps Platform Innovators" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/community/get-certified-26-edition-3?u=nayar" title="Get Certified application"><img src="https://developers.google.com/static/profile/badges/community/get-certified-26-edition-3/badge.svg" width="78" height="78" alt="Get Certified application" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/community/gdg/chapter/member/gdg-boston?u=nayar" title="GDG Boston Member"><img src="https://developers.google.com/static/profile/badges/community/gdg/chapter/badge.svg" width="78" height="78" alt="GDG Boston Member" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/community/gdg/chapter/member/gdg-cloud-lahore?u=nayar" title="GDG Cloud Lahore Member"><img src="https://developers.google.com/static/profile/badges/community/gdg/chapter/badge.svg" width="78" height="78" alt="GDG Cloud Lahore Member" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/community/gdg/chapter/member/gdg-cloud-islamabad?u=nayar" title="GDG CLOUD Islamabad Member"><img src="https://developers.google.com/static/profile/badges/community/gdg/chapter/badge.svg" width="78" height="78" alt="GDG CLOUD Islamabad Member" /></a>&nbsp;
+  <a href="https://developers.google.com/profile/badges/community/gdg/chapter/member/gdg-hamilton?u=nayar" title="GDG Hamilton Member"><img src="https://developers.google.com/static/profile/badges/community/gdg/chapter/badge.svg" width="78" height="78" alt="GDG Hamilton Member" /></a>
+</p>
+
+<p align="center"><a href="https://g.dev/nayar">View my full badge collection on Google Developers</a></p>
+
+---
+
 ## Certifications  
 
 <div align="center">
