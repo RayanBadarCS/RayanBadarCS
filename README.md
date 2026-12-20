@@ -302,19 +302,52 @@ These are selected credentials from my public [Credly profile](https://www.credl
 
 ---
 
-## Community & Leadership
+## Community &amp; Leadership
 
 <div align="center">
 
-| Role | Organization | Period |
-|:--|:--|:--|
-| Vice Chair-Person | IEEE Namal Student Branch | Oct 2026 – Present |
-| Core Member | AWS Namal Cloud Club | Dec 2025 – Present |
-| Ambassador | IEEE Day'25 & YESIST'26 | Jul 2025 – Present |
-| Social Media Head | IEEE SAC Islamabad | Present |
-| Head of Marketing | DEN Namal | Jul 2024 – May 2025 |
-| Marketing Head | Namal Dramatics Club | Oct 2025 – Present |
-| Cohort 4 Alumnus | ASPIRE Leadership Program | Aug–Oct 2025 |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>IEEE Namal Student Branch</h3>
+<strong>Vice Chair-Person</strong><br/>
+<sub>Oct 2026 – Present</sub>
+</td><td width="50%" valign="top">
+<h3>AWS Namal Cloud Club</h3>
+<strong>Core Member</strong><br/>
+<sub>Dec 2025 – Present</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>IEEE Day'25 &amp; YESIST'26</h3>
+<strong>Ambassador</strong><br/>
+<sub>Jul 2025 – Present</sub>
+</td><td width="50%" valign="top">
+<h3>IEEE SAC Islamabad</h3>
+<strong>Social Media Head</strong><br/>
+<sub>Present</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>DEN Namal</h3>
+<strong>Head of Marketing</strong><br/>
+<sub>Jul 2024 – May 2025</sub>
+</td><td width="50%" valign="top">
+<h3>Namal Dramatics Club</h3>
+<strong>Marketing Head</strong><br/>
+<sub>Oct 2025 – Present</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>ASPIRE Leadership Program</h3>
+<strong>Cohort 4 Alumnus</strong><br/>
+<sub>Aug–Oct 2025</sub>
+</td><td width="50%"></td>
+</tr>
+</table>
 
 </div>
 
