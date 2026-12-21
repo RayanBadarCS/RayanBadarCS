@@ -365,7 +365,7 @@ These are selected credentials from my public [Credly profile](https://www.credl
 
 ![footer](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png)
 
-<h4>Building systems that solve problems.</h4>
+<h4>Building systems that solve problems ...</h4>
 
 <sub>DevOps &amp; Cloud &nbsp;&middot;&nbsp; Full Stack &nbsp;&middot;&nbsp; AI Systems &nbsp;&middot;&nbsp; Cybersecurity &nbsp;&middot;&nbsp; Open to Collaboration</sub>
 
